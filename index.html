@@ -142,7 +142,7 @@
     thread.appendChild(typing); thread.scrollTop=thread.scrollHeight;
 
     const ctrl=new AbortController();
-    const timeoutId=setTimeout(()=>ctrl.abort(),30000);
+    const timeoutId=setTimeout(()=>ctrl.abort(),120000);
 
     fetch(WEBHOOK_URL,{
       method:'POST',
